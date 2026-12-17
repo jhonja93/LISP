@@ -1,0 +1,7 @@
+# Datos que genera ejercicios/DeberLISP.lisp al ejecutarse
+archivo.txt
+
+# Archivos compilados de LISP
+*.fasl
+*.fas
+*.lib
